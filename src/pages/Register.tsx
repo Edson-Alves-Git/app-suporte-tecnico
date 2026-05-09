@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { UserPlus, User, Mail, Phone, Lock, Eye, EyeOff, Shield, ChevronRight } from 'lucide-react';
-import { useAuth, UserRole } from '../contexts/AuthContext';
+import { useAuth, type UserRole } from '../contexts/AuthContext';
 import { useToast } from '../contexts/ToastContext';
 
 interface FormData {

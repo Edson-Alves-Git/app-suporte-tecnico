@@ -43,3 +43,5 @@ coverage/
 # System Files
 Thumbs.db
 desktop.ini
+
+.vercel
